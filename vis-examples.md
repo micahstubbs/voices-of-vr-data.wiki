@@ -1,4 +1,6 @@
-audio waveform visualization of episode Voices of VR #708 Indiecade’s Sam Roberts on the Future of Play
+# audio waveform visualization of episode 
+
+Voices of VR #708 Indiecade’s Sam Roberts on the Future of Play
 created by @kentbye
 
 https://www.youtube.com/watch?v=FozuEZaSifk
